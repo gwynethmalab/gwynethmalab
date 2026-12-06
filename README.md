@@ -33,11 +33,7 @@ BS Information Technology
 - Computer Hardware
 - Networking Fundamentals
 
-## 🎨 A Little More About Me
-
-Outside of learning about IT, I also enjoy digital art, music, and exploring creative things. I'm still building my skills and gaining experience, but I enjoy learning through hands-on projects and trying out things I'm not familiar with.
-
-## 🤝 Let's Connect
+## 🤝 You may reach me at:
 
 - **LinkedIn:** [Gwyneth Malab](https://www.linkedin.com/in/gwyneth-malab-347a29375/)
 - **Email:** gwynethmalab@gmail.com
